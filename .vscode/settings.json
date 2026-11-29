@@ -1,5 +1,5 @@
 {
   "gitdoc.enabled": true,
-  "gitdoc.autoPush": "onCommit",
+  "gitdoc.autoPush.enabled": true,
   "gitdoc.commitDebounceTime": 5000
 }
