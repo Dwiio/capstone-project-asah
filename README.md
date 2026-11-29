@@ -51,5 +51,3 @@ Test results and limitations: `docs/TESTING_REPORT.md`.
 - Official Asah Main Quest details are blocked pending the separate `Checklist Tech Stack` document referenced by the Project Brief.
 
 See `docs/` for audit, quest matrix, architecture, database, user guide, testing, AI limitations, data-science analysis, and deployment.
-
-tess
