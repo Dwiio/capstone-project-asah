@@ -33,7 +33,7 @@ Change the demo password before sharing or deploying. The server reads `ADMIN_EM
 
 ## Temporary demo data and SQL
 
-The local demo runtime loads a fresh copy of [`fixtures/demo-seed.json`](fixtures/demo-seed.json) into memory every time it starts. It includes the three original demonstration members and PG-0007–PG-0009 for H-7/H-3 reminder checks; dates are relative to the current day. Member/package edits, activity logs, chat history, and uploaded payment proof images are temporary and disappear when the server stops. They are never written to `storage/db.json` or `storage/payment-proofs/`; any existing files there are left untouched and are not loaded.
+The local demo runtime loads a fresh copy of [`fixtures/demo-seed.json`](fixtures/demo-seed.json) into memory every time it starts. It includes the three original demonstration members and PG-0007–PG-0009 for H-7/H-3 reminder checks; dates are relative to the current day. Member/package edits, activity logs, chat history, and uploaded payment proof images are temporary and disappear when the server stops. They are never written to `storage/db.json` or `storage/payment-proofs/`; legacy files at those paths are not loaded, and both paths are ignored by Git.
 
 The import-ready MySQL schema and synthetic demo rows are provided in `database/power_gym_fitness.sql` for phpMyAdmin. **The local demo runtime is not connected to the MySQL dump.** Before production or a real data migration, implement/configure a persistent MySQL repository and file/object storage, then run production integration tests.
 
