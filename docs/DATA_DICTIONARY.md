@@ -9,6 +9,10 @@
 | package_id | bigint | yes | Membership package relation | FK to membership_packages |
 | start_date | date | yes | Membership start | Used in validity calculation |
 | end_date | date | yes | Membership end | `expired` if earlier than current date |
+| payment_proof_path | varchar(500) | no | Stored proof file location/key | File stays in private file storage; not a database image/blob |
+| payment_proof_original_name | varchar(255) | no | Name of uploaded file | Admin only |
+| payment_proof_mime_type | enum | no | `image/png` / `image/jpeg` | Upload limit: 5 MiB |
+| payment_proof_size_bytes | int unsigned | no | Uploaded file size in bytes | Maximum 5,242,880 |
 | administrative_status | enum | yes | `active` / `inactive` administrative state | Separate from calculated expiry |
 | notes | varchar(500) | no | Admin note | Do not store sensitive unnecessary data |
 | deleted_at | timestamp | no | Soft deletion time | Null means visible record |

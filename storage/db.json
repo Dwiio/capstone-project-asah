@@ -70,9 +70,1383 @@
       "createdAt": "2026-11-22T14:59:23.735Z",
       "updatedAt": "2026-11-22T14:59:23.735Z",
       "deletedAt": null
+    },
+    {
+      "id": "PG-0004",
+      "name": "Test Member Updated",
+      "phone": "081234567899",
+      "email": "",
+      "packageId": "PKG-001",
+      "startDate": "2026-11-22",
+      "endDate": "2026-12-22",
+      "status": "active",
+      "notes": "",
+      "createdAt": "2026-12-04T12:45:00.845Z",
+      "updatedAt": "2026-12-04T12:45:00.858Z",
+      "deletedAt": "2026-12-04T12:45:00.866Z"
+    },
+    {
+      "id": "PG-0005",
+      "name": "Test Member Updated",
+      "phone": "081234567899",
+      "email": "",
+      "packageId": "PKG-001",
+      "startDate": "2026-11-22",
+      "endDate": "2026-12-22",
+      "status": "active",
+      "notes": "",
+      "createdAt": "2026-12-04T12:45:18.097Z",
+      "updatedAt": "2026-12-04T12:45:18.107Z",
+      "deletedAt": "2026-12-04T12:45:18.110Z"
+    },
+    {
+      "id": "PG-0006",
+      "name": "Test Member Updated",
+      "phone": "081234567899",
+      "email": "",
+      "packageId": "PKG-001",
+      "startDate": "2026-11-22",
+      "endDate": "2026-12-22",
+      "status": "active",
+      "notes": "",
+      "createdAt": "2026-12-04T14:53:00.792Z",
+      "updatedAt": "2026-12-04T14:53:00.805Z",
+      "deletedAt": "2026-12-04T14:53:00.813Z"
+    },
+    {
+      "id": "PG-0007",
+      "name": "Reminder H-7 Test",
+      "phone": "081234567899",
+      "email": "",
+      "packageId": "PKG-001",
+      "startDate": "2026-12-04",
+      "endDate": "2026-12-11",
+      "status": "active",
+      "notes": "",
+      "createdAt": "2026-12-04T14:53:00.865Z",
+      "updatedAt": "2026-12-04T14:53:00.865Z",
+      "deletedAt": null
+    },
+    {
+      "id": "PG-0008",
+      "name": "Reminder H-3 Test",
+      "phone": "081234567899",
+      "email": "",
+      "packageId": "PKG-001",
+      "startDate": "2026-12-04",
+      "endDate": "2026-12-07",
+      "status": "active",
+      "notes": "",
+      "createdAt": "2026-12-04T14:53:00.877Z",
+      "updatedAt": "2026-12-04T14:53:00.877Z",
+      "deletedAt": null
+    },
+    {
+      "id": "PG-0009",
+      "name": "Temporary H3 Browser Check",
+      "phone": "081234567890",
+      "email": "",
+      "packageId": "PKG-001",
+      "startDate": "2026-12-04",
+      "endDate": "2026-12-31",
+      "status": "active",
+      "notes": "",
+      "createdAt": "2026-12-04T14:53:41.925Z",
+      "updatedAt": "2026-12-04T15:28:32.763Z",
+      "deletedAt": null
+    },
+    {
+      "id": "PG-0010",
+      "name": "Test Member Updated",
+      "phone": "081234567899",
+      "email": "",
+      "packageId": "PKG-001",
+      "startDate": "2026-11-22",
+      "endDate": "2026-12-22",
+      "status": "active",
+      "notes": "",
+      "createdAt": "2026-12-04T15:14:46.998Z",
+      "updatedAt": "2026-12-04T15:14:47.011Z",
+      "deletedAt": "2026-12-04T15:14:47.020Z"
+    },
+    {
+      "id": "PG-0011",
+      "name": "Reminder H-7 Test",
+      "phone": "081234567899",
+      "email": "",
+      "packageId": "PKG-001",
+      "startDate": "2026-12-04",
+      "endDate": "2026-12-11",
+      "status": "active",
+      "notes": "",
+      "createdAt": "2026-12-04T15:14:47.052Z",
+      "updatedAt": "2026-12-04T15:14:47.052Z",
+      "deletedAt": "2026-12-04T15:14:47.070Z"
+    },
+    {
+      "id": "PG-0012",
+      "name": "Reminder H-3 Test",
+      "phone": "081234567899",
+      "email": "",
+      "packageId": "PKG-001",
+      "startDate": "2026-12-04",
+      "endDate": "2026-12-07",
+      "status": "active",
+      "notes": "",
+      "createdAt": "2026-12-04T15:14:47.060Z",
+      "updatedAt": "2026-12-04T15:14:47.060Z",
+      "deletedAt": "2026-12-04T15:14:47.077Z"
+    },
+    {
+      "id": "PG-0013",
+      "name": "Test Member Updated",
+      "phone": "081234567899",
+      "email": "",
+      "packageId": "PKG-001",
+      "startDate": "2026-11-22",
+      "endDate": "2026-12-22",
+      "status": "active",
+      "notes": "",
+      "createdAt": "2026-12-04T15:18:28.348Z",
+      "updatedAt": "2026-12-04T15:18:28.361Z",
+      "deletedAt": "2026-12-04T15:18:28.367Z"
+    },
+    {
+      "id": "PG-0014",
+      "name": "Reminder H-7 Test",
+      "phone": "081234567899",
+      "email": "",
+      "packageId": "PKG-001",
+      "startDate": "2026-12-04",
+      "endDate": "2026-12-11",
+      "status": "active",
+      "notes": "",
+      "createdAt": "2026-12-04T15:18:28.394Z",
+      "updatedAt": "2026-12-04T15:18:28.394Z",
+      "deletedAt": "2026-12-04T15:18:28.407Z"
+    },
+    {
+      "id": "PG-0015",
+      "name": "Reminder H-3 Test",
+      "phone": "081234567899",
+      "email": "",
+      "packageId": "PKG-001",
+      "startDate": "2026-12-04",
+      "endDate": "2026-12-07",
+      "status": "active",
+      "notes": "",
+      "createdAt": "2026-12-04T15:18:28.400Z",
+      "updatedAt": "2026-12-04T15:18:28.400Z",
+      "deletedAt": "2026-12-04T15:18:28.412Z"
+    },
+    {
+      "id": "PG-0016",
+      "name": "cek",
+      "phone": "222222222",
+      "email": "evanbaswara88@gmail.com",
+      "packageId": "PKG-002",
+      "startDate": "2026-12-19",
+      "endDate": "2026-12-25",
+      "status": "active",
+      "notes": "kjlllllllllllllll",
+      "createdAt": "2026-12-04T15:24:40.485Z",
+      "updatedAt": "2026-12-04T15:24:40.485Z",
+      "deletedAt": null
+    },
+    {
+      "id": "PG-0017",
+      "name": "Test Member Updated",
+      "phone": "081234567899",
+      "email": "",
+      "packageId": "PKG-001",
+      "startDate": "2026-11-22",
+      "endDate": "2026-12-22",
+      "status": "active",
+      "notes": "",
+      "paymentProof": null,
+      "createdAt": "2026-12-04T15:33:23.269Z",
+      "updatedAt": "2026-12-04T15:33:23.391Z",
+      "deletedAt": "2026-12-04T15:33:23.396Z"
+    },
+    {
+      "id": "PG-0019",
+      "name": "Reminder H-7 Test",
+      "phone": "081234567899",
+      "email": "",
+      "packageId": "PKG-001",
+      "startDate": "2026-12-04",
+      "endDate": "2026-12-11",
+      "status": "active",
+      "notes": "",
+      "paymentProof": null,
+      "createdAt": "2026-12-04T15:33:23.408Z",
+      "updatedAt": "2026-12-04T15:33:23.408Z",
+      "deletedAt": "2026-12-04T15:33:23.419Z"
+    },
+    {
+      "id": "PG-0020",
+      "name": "Reminder H-3 Test",
+      "phone": "081234567899",
+      "email": "",
+      "packageId": "PKG-001",
+      "startDate": "2026-12-04",
+      "endDate": "2026-12-07",
+      "status": "active",
+      "notes": "",
+      "paymentProof": null,
+      "createdAt": "2026-12-04T15:33:23.413Z",
+      "updatedAt": "2026-12-04T15:33:23.413Z",
+      "deletedAt": "2026-12-04T15:33:23.424Z"
+    },
+    {
+      "id": "PG-0021",
+      "name": "Test Member Updated",
+      "phone": "081234567899",
+      "email": "",
+      "packageId": "PKG-001",
+      "startDate": "2026-11-22",
+      "endDate": "2026-12-22",
+      "status": "active",
+      "notes": "",
+      "paymentProof": null,
+      "createdAt": "2026-12-04T15:33:39.102Z",
+      "updatedAt": "2026-12-04T15:33:39.246Z",
+      "deletedAt": "2026-12-04T15:33:39.250Z"
+    },
+    {
+      "id": "PG-0023",
+      "name": "Reminder H-7 Test",
+      "phone": "081234567899",
+      "email": "",
+      "packageId": "PKG-001",
+      "startDate": "2026-12-04",
+      "endDate": "2026-12-11",
+      "status": "active",
+      "notes": "",
+      "paymentProof": null,
+      "createdAt": "2026-12-04T15:33:39.266Z",
+      "updatedAt": "2026-12-04T15:33:39.266Z",
+      "deletedAt": "2026-12-04T15:33:39.279Z"
+    },
+    {
+      "id": "PG-0024",
+      "name": "Reminder H-3 Test",
+      "phone": "081234567899",
+      "email": "",
+      "packageId": "PKG-001",
+      "startDate": "2026-12-04",
+      "endDate": "2026-12-07",
+      "status": "active",
+      "notes": "",
+      "paymentProof": null,
+      "createdAt": "2026-12-04T15:33:39.272Z",
+      "updatedAt": "2026-12-04T15:33:39.272Z",
+      "deletedAt": "2026-12-04T15:33:39.284Z"
+    },
+    {
+      "id": "PG-0025",
+      "name": "Test Member Updated",
+      "phone": "081234567899",
+      "email": "",
+      "packageId": "PKG-001",
+      "startDate": "2026-11-22",
+      "endDate": "2026-12-22",
+      "status": "active",
+      "notes": "",
+      "paymentProof": null,
+      "createdAt": "2026-12-04T15:34:49.267Z",
+      "updatedAt": "2026-12-04T15:34:49.415Z",
+      "deletedAt": "2026-12-04T15:34:49.420Z"
+    },
+    {
+      "id": "PG-0027",
+      "name": "Reminder H-7 Test",
+      "phone": "081234567899",
+      "email": "",
+      "packageId": "PKG-001",
+      "startDate": "2026-12-04",
+      "endDate": "2026-12-11",
+      "status": "active",
+      "notes": "",
+      "paymentProof": null,
+      "createdAt": "2026-12-04T15:34:49.435Z",
+      "updatedAt": "2026-12-04T15:34:49.435Z",
+      "deletedAt": "2026-12-04T15:34:49.446Z"
+    },
+    {
+      "id": "PG-0028",
+      "name": "Reminder H-3 Test",
+      "phone": "081234567899",
+      "email": "",
+      "packageId": "PKG-001",
+      "startDate": "2026-12-04",
+      "endDate": "2026-12-07",
+      "status": "active",
+      "notes": "",
+      "paymentProof": null,
+      "createdAt": "2026-12-04T15:34:49.440Z",
+      "updatedAt": "2026-12-04T15:34:49.440Z",
+      "deletedAt": "2026-12-04T15:34:49.452Z"
+    },
+    {
+      "id": "PG-0029",
+      "name": "AA",
+      "phone": "081234567890",
+      "email": "lenovo_PF62BWAH@outlook.com",
+      "packageId": "PKG-001",
+      "startDate": "2026-12-04",
+      "endDate": "2026-12-31",
+      "status": "active",
+      "notes": "IWIWIWIWI",
+      "paymentProof": {
+        "storageKey": "cdded0fb-59d5-4572-8518-108e429962bf.png",
+        "originalName": "ERD_Relasi_7.png",
+        "mimeType": "image/png",
+        "sizeBytes": 266333,
+        "uploadedAt": "2026-12-04T15:37:08.115Z"
+      },
+      "createdAt": "2026-12-04T15:37:08.115Z",
+      "updatedAt": "2026-12-04T15:37:08.115Z",
+      "deletedAt": null
+    },
+    {
+      "id": "PG-0030",
+      "name": "YYY",
+      "phone": "9999999999999999",
+      "email": "lenovo_PF62BWAH@outlook.com",
+      "packageId": "PKG-001",
+      "startDate": "2026-12-01",
+      "endDate": "2026-12-04",
+      "status": "active",
+      "notes": "",
+      "paymentProof": null,
+      "createdAt": "2026-12-04T15:38:18.731Z",
+      "updatedAt": "2026-12-04T15:38:18.731Z",
+      "deletedAt": null
+    },
+    {
+      "id": "PG-0031",
+      "name": "Test Member Updated",
+      "phone": "081234567650",
+      "email": "",
+      "packageId": "PKG-001",
+      "startDate": "2026-11-22",
+      "endDate": "2026-12-22",
+      "status": "active",
+      "notes": "",
+      "paymentProof": null,
+      "createdAt": "2026-12-04T15:48:34.805Z",
+      "updatedAt": "2026-12-04T15:48:34.997Z",
+      "deletedAt": "2026-12-04T15:48:35.002Z"
+    },
+    {
+      "id": "PG-0035",
+      "name": "Reminder H-7 Test",
+      "phone": "081299999002",
+      "email": "",
+      "packageId": "PKG-001",
+      "startDate": "2026-12-04",
+      "endDate": "2026-12-11",
+      "status": "active",
+      "notes": "",
+      "paymentProof": null,
+      "createdAt": "2026-12-04T15:48:35.015Z",
+      "updatedAt": "2026-12-04T15:48:35.015Z",
+      "deletedAt": "2026-12-04T15:48:35.026Z"
+    },
+    {
+      "id": "PG-0036",
+      "name": "Reminder H-3 Test",
+      "phone": "081299999003",
+      "email": "",
+      "packageId": "PKG-001",
+      "startDate": "2026-12-04",
+      "endDate": "2026-12-07",
+      "status": "active",
+      "notes": "",
+      "paymentProof": null,
+      "createdAt": "2026-12-04T15:48:35.019Z",
+      "updatedAt": "2026-12-04T15:48:35.019Z",
+      "deletedAt": "2026-12-04T15:48:35.031Z"
+    },
+    {
+      "id": "PG-0037",
+      "name": "Test Member Updated",
+      "phone": "081234567650",
+      "email": "",
+      "packageId": "PKG-001",
+      "startDate": "2026-11-22",
+      "endDate": "2026-12-22",
+      "status": "active",
+      "notes": "",
+      "paymentProof": null,
+      "createdAt": "2026-12-04T15:52:46.484Z",
+      "updatedAt": "2026-12-04T15:52:46.734Z",
+      "deletedAt": "2026-12-04T15:52:46.742Z"
+    },
+    {
+      "id": "PG-0041",
+      "name": "Reminder H-7 Test",
+      "phone": "081299999002",
+      "email": "",
+      "packageId": "PKG-001",
+      "startDate": "2026-12-04",
+      "endDate": "2026-12-11",
+      "status": "active",
+      "notes": "",
+      "paymentProof": null,
+      "createdAt": "2026-12-04T15:52:46.775Z",
+      "updatedAt": "2026-12-04T15:52:46.775Z",
+      "deletedAt": "2026-12-04T15:52:46.797Z"
+    },
+    {
+      "id": "PG-0042",
+      "name": "Reminder H-3 Test",
+      "phone": "081299999003",
+      "email": "",
+      "packageId": "PKG-001",
+      "startDate": "2026-12-04",
+      "endDate": "2026-12-07",
+      "status": "active",
+      "notes": "",
+      "paymentProof": null,
+      "createdAt": "2026-12-04T15:52:46.785Z",
+      "updatedAt": "2026-12-04T15:52:46.785Z",
+      "deletedAt": "2026-12-04T15:52:46.806Z"
     }
   ],
   "logs": [
+    {
+      "id": "f743623e-10ce-41fa-8c85-1064c321994c",
+      "action": "LOGIN",
+      "detail": "Administrator masuk",
+      "user": "admin@powergym.local",
+      "at": "2026-12-04T16:03:07.825Z"
+    },
+    {
+      "id": "b613dea4-cf1e-4a41-803c-7199fe5ff864",
+      "action": "LOGIN",
+      "detail": "Administrator masuk",
+      "user": "admin@powergym.local",
+      "at": "2026-12-04T16:02:04.281Z"
+    },
+    {
+      "id": "098f4fc5-b6d0-45b1-9f53-5b2e98b08934",
+      "action": "LOGIN",
+      "detail": "Administrator masuk",
+      "user": "admin@powergym.local",
+      "at": "2026-12-04T15:59:31.395Z"
+    },
+    {
+      "id": "ab68d4fe-fbe1-4a3b-aac1-a1369ed44b8d",
+      "action": "LOGIN",
+      "detail": "Administrator masuk",
+      "user": "admin@powergym.local",
+      "at": "2026-12-04T15:58:53.112Z"
+    },
+    {
+      "id": "c647fe63-5944-4b2b-ab2b-f632e693a90c",
+      "action": "LOGIN",
+      "detail": "Administrator masuk",
+      "user": "admin@powergym.local",
+      "at": "2026-12-04T15:56:41.146Z"
+    },
+    {
+      "id": "004ec5a2-e08a-4a86-82b7-4677b3567c01",
+      "action": "LOGIN",
+      "detail": "Administrator masuk",
+      "user": "admin@powergym.local",
+      "at": "2026-12-04T15:54:16.970Z"
+    },
+    {
+      "id": "3797c8d1-c85c-4a1f-87b8-67a02a32f4bd",
+      "action": "LOGIN",
+      "detail": "Administrator masuk",
+      "user": "admin@powergym.local",
+      "at": "2026-12-04T15:53:36.335Z"
+    },
+    {
+      "id": "7eb48a3a-64ce-410b-b429-320308a94887",
+      "action": "LOGOUT",
+      "detail": "Administrator keluar",
+      "user": "system",
+      "at": "2026-12-04T15:53:33.677Z"
+    },
+    {
+      "id": "e0e0bf96-a2ce-4011-b676-3b51262b3851",
+      "action": "LOGIN",
+      "detail": "Administrator masuk",
+      "user": "admin@powergym.local",
+      "at": "2026-12-04T15:53:21.662Z"
+    },
+    {
+      "id": "1a611654-72a7-4aae-ac4e-bf16a7570742",
+      "action": "LOGOUT",
+      "detail": "Administrator keluar",
+      "user": "system",
+      "at": "2026-12-04T15:52:46.836Z"
+    },
+    {
+      "id": "8e2b6f3b-c0a3-4e13-944a-976ee133ee62",
+      "action": "MEMBER_DELETE",
+      "detail": "Anggota PG-0042 diarsipkan",
+      "user": "USR-001",
+      "at": "2026-12-04T15:52:46.807Z"
+    },
+    {
+      "id": "5b1093f4-992f-4d42-baa7-ce2a590a790d",
+      "action": "MEMBER_DELETE",
+      "detail": "Anggota PG-0041 diarsipkan",
+      "user": "USR-001",
+      "at": "2026-12-04T15:52:46.799Z"
+    },
+    {
+      "id": "eb7bf031-72ed-45de-9020-e891035edd5f",
+      "action": "MEMBER_CREATE",
+      "detail": "Anggota PG-0042 ditambahkan",
+      "user": "USR-001",
+      "at": "2026-12-04T15:52:46.788Z"
+    },
+    {
+      "id": "7d627513-e2b9-47f3-a74e-c824564fad6f",
+      "action": "MEMBER_CREATE",
+      "detail": "Anggota PG-0041 ditambahkan",
+      "user": "USR-001",
+      "at": "2026-12-04T15:52:46.777Z"
+    },
+    {
+      "id": "1d44bbc5-fe4b-4bcf-8cd9-6a102e7b9384",
+      "action": "MEMBER_DELETE",
+      "detail": "Anggota PG-0037 diarsipkan",
+      "user": "USR-001",
+      "at": "2026-12-04T15:52:46.745Z"
+    },
+    {
+      "id": "facfd3b8-1547-4aef-b989-4a518089abdc",
+      "action": "MEMBER_UPDATE",
+      "detail": "Anggota PG-0037 diperbarui",
+      "user": "USR-001",
+      "at": "2026-12-04T15:52:46.736Z"
+    },
+    {
+      "id": "6c7b54be-b69c-4456-bdd1-7dbbc9b5aa58",
+      "action": "MEMBER_DELETE",
+      "detail": "Anggota PG-0040 diarsipkan",
+      "user": "USR-001",
+      "at": "2026-12-04T15:52:46.719Z"
+    },
+    {
+      "id": "9873f0f0-248b-46ce-a11a-866de927235f",
+      "action": "MEMBER_UPDATE",
+      "detail": "Anggota PG-0040 diperbarui",
+      "user": "USR-001",
+      "at": "2026-12-04T15:52:46.709Z"
+    },
+    {
+      "id": "a72a4cb5-9b2c-4c37-b2cf-c2fed755d7ae",
+      "action": "MEMBER_CREATE",
+      "detail": "Anggota PG-0040 ditambahkan",
+      "user": "USR-001",
+      "at": "2026-12-04T15:52:46.684Z"
+    },
+    {
+      "id": "332daaa1-ae93-40be-ac44-4c8a14ff8eeb",
+      "action": "MEMBER_DELETE",
+      "detail": "Anggota PG-0039 diarsipkan",
+      "user": "USR-001",
+      "at": "2026-12-04T15:52:46.558Z"
+    },
+    {
+      "id": "0f728dd2-b3dc-4a27-a660-46baa99065cc",
+      "action": "MEMBER_DELETE",
+      "detail": "Anggota PG-0038 diarsipkan",
+      "user": "USR-001",
+      "at": "2026-12-04T15:52:46.544Z"
+    },
+    {
+      "id": "102c8bbc-f386-45ae-98e8-39cc03ad7f88",
+      "action": "MEMBER_CREATE",
+      "detail": "Anggota PG-0039 ditambahkan",
+      "user": "USR-001",
+      "at": "2026-12-04T15:52:46.532Z"
+    },
+    {
+      "id": "d703520d-3504-43bc-b764-355e44bd058b",
+      "action": "MEMBER_CREATE",
+      "detail": "Anggota PG-0038 ditambahkan",
+      "user": "USR-001",
+      "at": "2026-12-04T15:52:46.496Z"
+    },
+    {
+      "id": "ecab637a-1ed8-4465-9ab8-dc3ff972e51e",
+      "action": "MEMBER_CREATE",
+      "detail": "Anggota PG-0037 ditambahkan",
+      "user": "USR-001",
+      "at": "2026-12-04T15:52:46.486Z"
+    },
+    {
+      "id": "fcc89ad3-04c6-460d-9d38-1660ea269ad3",
+      "action": "LOGIN",
+      "detail": "Administrator masuk",
+      "user": "admin@powergym.local",
+      "at": "2026-12-04T15:52:46.465Z"
+    },
+    {
+      "id": "73003d82-308a-457c-865d-a70b501fd1a4",
+      "action": "LOGOUT",
+      "detail": "Administrator keluar",
+      "user": "system",
+      "at": "2026-12-04T15:48:35.052Z"
+    },
+    {
+      "id": "8198ff62-5c74-4cdd-b8fd-0ab132ffe374",
+      "action": "MEMBER_DELETE",
+      "detail": "Anggota PG-0036 diarsipkan",
+      "user": "USR-001",
+      "at": "2026-12-04T15:48:35.032Z"
+    },
+    {
+      "id": "80193d45-35d7-4081-8b09-a2c7a358225a",
+      "action": "MEMBER_DELETE",
+      "detail": "Anggota PG-0035 diarsipkan",
+      "user": "USR-001",
+      "at": "2026-12-04T15:48:35.027Z"
+    },
+    {
+      "id": "1d9d4cf4-f6fb-4cbb-ac00-368fed05a8cc",
+      "action": "MEMBER_CREATE",
+      "detail": "Anggota PG-0036 ditambahkan",
+      "user": "USR-001",
+      "at": "2026-12-04T15:48:35.020Z"
+    },
+    {
+      "id": "eef67fda-984f-421f-9089-77fa1ceff911",
+      "action": "MEMBER_CREATE",
+      "detail": "Anggota PG-0035 ditambahkan",
+      "user": "USR-001",
+      "at": "2026-12-04T15:48:35.016Z"
+    },
+    {
+      "id": "e8555895-751b-4e64-8d43-8a53bc764e15",
+      "action": "MEMBER_DELETE",
+      "detail": "Anggota PG-0031 diarsipkan",
+      "user": "USR-001",
+      "at": "2026-12-04T15:48:35.003Z"
+    },
+    {
+      "id": "787545b7-6bc1-4e1e-b472-3bfb1313fc56",
+      "action": "MEMBER_UPDATE",
+      "detail": "Anggota PG-0031 diperbarui",
+      "user": "USR-001",
+      "at": "2026-12-04T15:48:34.998Z"
+    },
+    {
+      "id": "e4c05ad5-23ef-4623-bf72-ad22920c6465",
+      "action": "MEMBER_DELETE",
+      "detail": "Anggota PG-0034 diarsipkan",
+      "user": "USR-001",
+      "at": "2026-12-04T15:48:34.986Z"
+    },
+    {
+      "id": "c75ad143-21d6-4fea-b5ed-e876e8b866e2",
+      "action": "MEMBER_UPDATE",
+      "detail": "Anggota PG-0034 diperbarui",
+      "user": "USR-001",
+      "at": "2026-12-04T15:48:34.979Z"
+    },
+    {
+      "id": "713019cb-88ba-4be0-b418-fc08b4601a7c",
+      "action": "MEMBER_CREATE",
+      "detail": "Anggota PG-0034 ditambahkan",
+      "user": "USR-001",
+      "at": "2026-12-04T15:48:34.957Z"
+    },
+    {
+      "id": "449e0fe3-ff1a-41d4-8145-f2ccbb6bc89d",
+      "action": "MEMBER_DELETE",
+      "detail": "Anggota PG-0033 diarsipkan",
+      "user": "USR-001",
+      "at": "2026-12-04T15:48:34.856Z"
+    },
+    {
+      "id": "51fa7e14-b8e3-4528-b0b7-997f87fac4f6",
+      "action": "MEMBER_DELETE",
+      "detail": "Anggota PG-0032 diarsipkan",
+      "user": "USR-001",
+      "at": "2026-12-04T15:48:34.849Z"
+    },
+    {
+      "id": "f57dac18-c639-45a0-a2f2-a14e976f7f88",
+      "action": "MEMBER_CREATE",
+      "detail": "Anggota PG-0033 ditambahkan",
+      "user": "USR-001",
+      "at": "2026-12-04T15:48:34.835Z"
+    },
+    {
+      "id": "8d38de8f-1f02-4d57-b852-f5deb2da4ed4",
+      "action": "MEMBER_CREATE",
+      "detail": "Anggota PG-0032 ditambahkan",
+      "user": "USR-001",
+      "at": "2026-12-04T15:48:34.814Z"
+    },
+    {
+      "id": "6cf84e78-2356-4462-9a51-796443089e20",
+      "action": "MEMBER_CREATE",
+      "detail": "Anggota PG-0031 ditambahkan",
+      "user": "USR-001",
+      "at": "2026-12-04T15:48:34.806Z"
+    },
+    {
+      "id": "97332f03-bab6-4368-b8dd-96903eb1e383",
+      "action": "LOGIN",
+      "detail": "Administrator masuk",
+      "user": "admin@powergym.local",
+      "at": "2026-12-04T15:48:34.789Z"
+    },
+    {
+      "id": "d9d37806-1d10-4894-9728-88e76cf8bf0e",
+      "action": "LOGOUT",
+      "detail": "Administrator keluar",
+      "user": "system",
+      "at": "2026-12-04T15:48:17.921Z"
+    },
+    {
+      "id": "86f9947d-ea8e-4115-9743-01705f87caaf",
+      "action": "MEMBER_DELETE",
+      "detail": "Anggota PG-0032 diarsipkan",
+      "user": "USR-001",
+      "at": "2026-12-04T15:48:17.879Z"
+    },
+    {
+      "id": "18165668-8449-4167-b67f-c28527b732d2",
+      "action": "MEMBER_DELETE",
+      "detail": "Anggota PG-0031 diarsipkan",
+      "user": "USR-001",
+      "at": "2026-12-04T15:48:17.869Z"
+    },
+    {
+      "id": "954a0f9f-5f38-49d4-b03c-b245b3386538",
+      "action": "MEMBER_CREATE",
+      "detail": "Anggota PG-0032 ditambahkan",
+      "user": "USR-001",
+      "at": "2026-12-04T15:48:17.859Z"
+    },
+    {
+      "id": "cc9afdb0-f14d-4c97-aa60-5792e80aacea",
+      "action": "MEMBER_CREATE",
+      "detail": "Anggota PG-0031 ditambahkan",
+      "user": "USR-001",
+      "at": "2026-12-04T15:48:17.832Z"
+    },
+    {
+      "id": "379f1bbb-7bb2-45fe-bbbb-569c9928022b",
+      "action": "LOGIN",
+      "detail": "Administrator masuk",
+      "user": "admin@powergym.local",
+      "at": "2026-12-04T15:48:17.804Z"
+    },
+    {
+      "id": "f347581e-793b-48b9-8067-837edd917700",
+      "action": "MEMBER_CREATE",
+      "detail": "Anggota PG-0030 ditambahkan",
+      "user": "USR-001",
+      "at": "2026-12-04T15:38:18.733Z"
+    },
+    {
+      "id": "ac73f501-959b-4451-99ab-b9314d50c3e0",
+      "action": "MEMBER_CREATE",
+      "detail": "Anggota PG-0029 ditambahkan",
+      "user": "USR-001",
+      "at": "2026-12-04T15:37:08.117Z"
+    },
+    {
+      "id": "26b261cd-bc2c-45eb-928a-34bfe6680418",
+      "action": "LOGIN",
+      "detail": "Administrator masuk",
+      "user": "admin@powergym.local",
+      "at": "2026-12-04T15:36:19.184Z"
+    },
+    {
+      "id": "b2dc2149-5491-48d4-adad-921890575893",
+      "action": "LOGOUT",
+      "detail": "Administrator keluar",
+      "user": "system",
+      "at": "2026-12-04T15:34:49.469Z"
+    },
+    {
+      "id": "535841cf-63a6-43e3-893d-a7fdceae52a6",
+      "action": "MEMBER_DELETE",
+      "detail": "Anggota PG-0028 diarsipkan",
+      "user": "USR-001",
+      "at": "2026-12-04T15:34:49.453Z"
+    },
+    {
+      "id": "3a14cc9a-ee7a-4fe9-a75f-edbc8c3c89fc",
+      "action": "MEMBER_DELETE",
+      "detail": "Anggota PG-0027 diarsipkan",
+      "user": "USR-001",
+      "at": "2026-12-04T15:34:49.449Z"
+    },
+    {
+      "id": "d8877c24-18a7-4bab-a681-557a34b5502e",
+      "action": "MEMBER_CREATE",
+      "detail": "Anggota PG-0028 ditambahkan",
+      "user": "USR-001",
+      "at": "2026-12-04T15:34:49.441Z"
+    },
+    {
+      "id": "527c5876-7bbe-46f5-b32b-24adf1698f32",
+      "action": "MEMBER_CREATE",
+      "detail": "Anggota PG-0027 ditambahkan",
+      "user": "USR-001",
+      "at": "2026-12-04T15:34:49.436Z"
+    },
+    {
+      "id": "7abb49e2-8fe4-468a-8cb7-4eb3892c8b07",
+      "action": "MEMBER_DELETE",
+      "detail": "Anggota PG-0025 diarsipkan",
+      "user": "USR-001",
+      "at": "2026-12-04T15:34:49.422Z"
+    },
+    {
+      "id": "18c22f7a-194d-42fc-8369-66d5e15de0b5",
+      "action": "MEMBER_UPDATE",
+      "detail": "Anggota PG-0025 diperbarui",
+      "user": "USR-001",
+      "at": "2026-12-04T15:34:49.417Z"
+    },
+    {
+      "id": "8793a03f-8a8e-4d72-9a65-0f51fe511654",
+      "action": "MEMBER_DELETE",
+      "detail": "Anggota PG-0026 diarsipkan",
+      "user": "USR-001",
+      "at": "2026-12-04T15:34:49.403Z"
+    },
+    {
+      "id": "beaa938d-6966-4288-abed-56b81afe8e18",
+      "action": "MEMBER_UPDATE",
+      "detail": "Anggota PG-0026 diperbarui",
+      "user": "USR-001",
+      "at": "2026-12-04T15:34:49.396Z"
+    },
+    {
+      "id": "e05790b3-5681-451a-8f4a-d73593c2895a",
+      "action": "MEMBER_CREATE",
+      "detail": "Anggota PG-0026 ditambahkan",
+      "user": "USR-001",
+      "at": "2026-12-04T15:34:49.370Z"
+    },
+    {
+      "id": "53cc70dd-38b9-4d60-9e0d-f971806f7362",
+      "action": "MEMBER_CREATE",
+      "detail": "Anggota PG-0025 ditambahkan",
+      "user": "USR-001",
+      "at": "2026-12-04T15:34:49.268Z"
+    },
+    {
+      "id": "b5ee9853-afc0-4915-a70a-640731f25684",
+      "action": "LOGIN",
+      "detail": "Administrator masuk",
+      "user": "admin@powergym.local",
+      "at": "2026-12-04T15:34:49.251Z"
+    },
+    {
+      "id": "393fbb77-9ed8-4f16-831d-4b68688568d4",
+      "action": "LOGOUT",
+      "detail": "Administrator keluar",
+      "user": "system",
+      "at": "2026-12-04T15:33:39.302Z"
+    },
+    {
+      "id": "3b71a4b4-dc1c-4ff9-a056-b0d3d5ab1c2a",
+      "action": "MEMBER_DELETE",
+      "detail": "Anggota PG-0024 diarsipkan",
+      "user": "USR-001",
+      "at": "2026-12-04T15:33:39.285Z"
+    },
+    {
+      "id": "811c0413-48d6-4bc6-b80f-ba6a821b9ea8",
+      "action": "MEMBER_DELETE",
+      "detail": "Anggota PG-0023 diarsipkan",
+      "user": "USR-001",
+      "at": "2026-12-04T15:33:39.281Z"
+    },
+    {
+      "id": "b64ad22a-81d5-4c24-9e6d-a865f52c3acb",
+      "action": "MEMBER_CREATE",
+      "detail": "Anggota PG-0024 ditambahkan",
+      "user": "USR-001",
+      "at": "2026-12-04T15:33:39.274Z"
+    },
+    {
+      "id": "7bd0afa4-453c-48de-94d8-61cd378970dc",
+      "action": "MEMBER_CREATE",
+      "detail": "Anggota PG-0023 ditambahkan",
+      "user": "USR-001",
+      "at": "2026-12-04T15:33:39.267Z"
+    },
+    {
+      "id": "d73e32db-edab-4b31-926a-9400c29ffaec",
+      "action": "MEMBER_DELETE",
+      "detail": "Anggota PG-0021 diarsipkan",
+      "user": "USR-001",
+      "at": "2026-12-04T15:33:39.251Z"
+    },
+    {
+      "id": "b197994f-3abb-4b9c-ab45-15f79f47145f",
+      "action": "MEMBER_UPDATE",
+      "detail": "Anggota PG-0021 diperbarui",
+      "user": "USR-001",
+      "at": "2026-12-04T15:33:39.247Z"
+    },
+    {
+      "id": "e1b7d3c7-cf2f-4e85-ab13-d2c4f3e58e4a",
+      "action": "MEMBER_DELETE",
+      "detail": "Anggota PG-0022 diarsipkan",
+      "user": "USR-001",
+      "at": "2026-12-04T15:33:39.229Z"
+    },
+    {
+      "id": "bccab37c-c5fa-49ed-acb0-5a1ecc5ea3d1",
+      "action": "MEMBER_CREATE",
+      "detail": "Anggota PG-0022 ditambahkan",
+      "user": "USR-001",
+      "at": "2026-12-04T15:33:39.217Z"
+    },
+    {
+      "id": "7fe9413e-3c1e-427a-9b95-5c890ea50cfa",
+      "action": "MEMBER_CREATE",
+      "detail": "Anggota PG-0021 ditambahkan",
+      "user": "USR-001",
+      "at": "2026-12-04T15:33:39.103Z"
+    },
+    {
+      "id": "dde62955-4b2f-430d-be01-6aed6d08b833",
+      "action": "LOGIN",
+      "detail": "Administrator masuk",
+      "user": "admin@powergym.local",
+      "at": "2026-12-04T15:33:39.087Z"
+    },
+    {
+      "id": "1f1ec56c-5fee-4e20-b87b-250d83b5dfb3",
+      "action": "LOGOUT",
+      "detail": "Administrator keluar",
+      "user": "system",
+      "at": "2026-12-04T15:33:23.442Z"
+    },
+    {
+      "id": "a528fb98-9185-4dbb-8237-f2c040a41b47",
+      "action": "MEMBER_DELETE",
+      "detail": "Anggota PG-0020 diarsipkan",
+      "user": "USR-001",
+      "at": "2026-12-04T15:33:23.425Z"
+    },
+    {
+      "id": "3d5d4ac1-6c18-4a50-a32f-2218b30a56ed",
+      "action": "MEMBER_DELETE",
+      "detail": "Anggota PG-0019 diarsipkan",
+      "user": "USR-001",
+      "at": "2026-12-04T15:33:23.420Z"
+    },
+    {
+      "id": "ed7b5d95-bdbe-4fc0-b763-2d12d044da59",
+      "action": "MEMBER_CREATE",
+      "detail": "Anggota PG-0020 ditambahkan",
+      "user": "USR-001",
+      "at": "2026-12-04T15:33:23.414Z"
+    },
+    {
+      "id": "c27ab23f-c9b4-4523-8074-6c70e5dc317f",
+      "action": "MEMBER_CREATE",
+      "detail": "Anggota PG-0019 ditambahkan",
+      "user": "USR-001",
+      "at": "2026-12-04T15:33:23.409Z"
+    },
+    {
+      "id": "0e7a5aee-a31d-4c6d-ac2e-0e48de527457",
+      "action": "MEMBER_DELETE",
+      "detail": "Anggota PG-0017 diarsipkan",
+      "user": "USR-001",
+      "at": "2026-12-04T15:33:23.397Z"
+    },
+    {
+      "id": "efb3a207-cb49-4bac-9dd5-8ddf0b7231b3",
+      "action": "MEMBER_UPDATE",
+      "detail": "Anggota PG-0017 diperbarui",
+      "user": "USR-001",
+      "at": "2026-12-04T15:33:23.392Z"
+    },
+    {
+      "id": "9bfae8d0-b226-4a49-9ba3-9483069abd40",
+      "action": "MEMBER_DELETE",
+      "detail": "Anggota PG-0018 diarsipkan",
+      "user": "USR-001",
+      "at": "2026-12-04T15:33:23.374Z"
+    },
+    {
+      "id": "66a2ae5c-4e6e-4c54-b98f-45567778600b",
+      "action": "MEMBER_CREATE",
+      "detail": "Anggota PG-0018 ditambahkan",
+      "user": "USR-001",
+      "at": "2026-12-04T15:33:23.363Z"
+    },
+    {
+      "id": "c5d80703-a323-4507-af38-2412502baabb",
+      "action": "MEMBER_CREATE",
+      "detail": "Anggota PG-0017 ditambahkan",
+      "user": "USR-001",
+      "at": "2026-12-04T15:33:23.270Z"
+    },
+    {
+      "id": "f9240e51-e27b-431d-b958-344d64a290a6",
+      "action": "LOGIN",
+      "detail": "Administrator masuk",
+      "user": "admin@powergym.local",
+      "at": "2026-12-04T15:33:23.252Z"
+    },
+    {
+      "id": "661e0108-268b-48d4-b5ab-0149042478cc",
+      "action": "MEMBER_UPDATE",
+      "detail": "Anggota PG-0009 diperbarui",
+      "user": "USR-001",
+      "at": "2026-12-04T15:28:32.765Z"
+    },
+    {
+      "id": "e7931313-a56a-41fb-b4e8-a69790d292da",
+      "action": "MEMBER_CREATE",
+      "detail": "Anggota PG-0016 ditambahkan",
+      "user": "USR-001",
+      "at": "2026-12-04T15:24:40.490Z"
+    },
+    {
+      "id": "8d67b3e9-5e2b-44e3-b2e0-90fa5933b2c7",
+      "action": "LOGIN",
+      "detail": "Administrator masuk",
+      "user": "admin@powergym.local",
+      "at": "2026-12-04T15:20:22.373Z"
+    },
+    {
+      "id": "dd7941bc-3fa9-438d-a1e5-0d2d3e945686",
+      "action": "LOGIN",
+      "detail": "Administrator masuk",
+      "user": "admin@powergym.local",
+      "at": "2026-12-04T15:18:40.223Z"
+    },
+    {
+      "id": "46c2730e-6f11-45e8-96a3-84888e682ee5",
+      "action": "LOGOUT",
+      "detail": "Administrator keluar",
+      "user": "system",
+      "at": "2026-12-04T15:18:28.434Z"
+    },
+    {
+      "id": "1f5dee99-0f75-4237-a94d-07172e283c36",
+      "action": "MEMBER_DELETE",
+      "detail": "Anggota PG-0015 diarsipkan",
+      "user": "USR-001",
+      "at": "2026-12-04T15:18:28.413Z"
+    },
+    {
+      "id": "7774e78b-a6e8-4068-acdd-dbd5632f7b92",
+      "action": "MEMBER_DELETE",
+      "detail": "Anggota PG-0014 diarsipkan",
+      "user": "USR-001",
+      "at": "2026-12-04T15:18:28.409Z"
+    },
+    {
+      "id": "e02dab20-4eda-42a8-8d4f-33ce44af96ae",
+      "action": "MEMBER_CREATE",
+      "detail": "Anggota PG-0015 ditambahkan",
+      "user": "USR-001",
+      "at": "2026-12-04T15:18:28.401Z"
+    },
+    {
+      "id": "030d38f4-74a6-4c64-8f3c-76b13dd6ad77",
+      "action": "MEMBER_CREATE",
+      "detail": "Anggota PG-0014 ditambahkan",
+      "user": "USR-001",
+      "at": "2026-12-04T15:18:28.395Z"
+    },
+    {
+      "id": "7782f235-d0f2-4ac4-b94d-6d60466fb552",
+      "action": "MEMBER_DELETE",
+      "detail": "Anggota PG-0013 diarsipkan",
+      "user": "USR-001",
+      "at": "2026-12-04T15:18:28.369Z"
+    },
+    {
+      "id": "ace40090-d3c5-4f3d-a9b1-83fc62ad6f02",
+      "action": "MEMBER_UPDATE",
+      "detail": "Anggota PG-0013 diperbarui",
+      "user": "USR-001",
+      "at": "2026-12-04T15:18:28.362Z"
+    },
+    {
+      "id": "70af8863-8ef6-496d-a390-0ebfdfa46824",
+      "action": "MEMBER_CREATE",
+      "detail": "Anggota PG-0013 ditambahkan",
+      "user": "USR-001",
+      "at": "2026-12-04T15:18:28.349Z"
+    },
+    {
+      "id": "8520f2a3-9004-4a79-a750-be99f5fb0136",
+      "action": "LOGIN",
+      "detail": "Administrator masuk",
+      "user": "admin@powergym.local",
+      "at": "2026-12-04T15:18:28.333Z"
+    },
+    {
+      "id": "576fb9d2-eb93-45d8-be67-21c741675417",
+      "action": "LOGIN",
+      "detail": "Administrator masuk",
+      "user": "admin@powergym.local",
+      "at": "2026-12-04T15:15:29.046Z"
+    },
+    {
+      "id": "247c152f-0e70-48b2-85b8-2e025c52e62c",
+      "action": "LOGOUT",
+      "detail": "Administrator keluar",
+      "user": "system",
+      "at": "2026-12-04T15:14:47.101Z"
+    },
+    {
+      "id": "6b5a2924-bdbd-40ed-9a41-5395a7ae65ae",
+      "action": "MEMBER_DELETE",
+      "detail": "Anggota PG-0012 diarsipkan",
+      "user": "USR-001",
+      "at": "2026-12-04T15:14:47.078Z"
+    },
+    {
+      "id": "a50946f6-3707-4c48-bd00-3240771635db",
+      "action": "MEMBER_DELETE",
+      "detail": "Anggota PG-0011 diarsipkan",
+      "user": "USR-001",
+      "at": "2026-12-04T15:14:47.072Z"
+    },
+    {
+      "id": "958b0c4e-9938-476e-b997-58ce2d5b3241",
+      "action": "MEMBER_CREATE",
+      "detail": "Anggota PG-0012 ditambahkan",
+      "user": "USR-001",
+      "at": "2026-12-04T15:14:47.061Z"
+    },
+    {
+      "id": "6fa07c88-16e6-44d1-a96b-3eaae62e066e",
+      "action": "MEMBER_CREATE",
+      "detail": "Anggota PG-0011 ditambahkan",
+      "user": "USR-001",
+      "at": "2026-12-04T15:14:47.054Z"
+    },
+    {
+      "id": "6249ec0e-734d-49ab-b4cd-5c7485c36400",
+      "action": "MEMBER_DELETE",
+      "detail": "Anggota PG-0010 diarsipkan",
+      "user": "USR-001",
+      "at": "2026-12-04T15:14:47.021Z"
+    },
+    {
+      "id": "bbd281f5-8fa1-4a32-82e0-cfaad6cc2b5c",
+      "action": "MEMBER_UPDATE",
+      "detail": "Anggota PG-0010 diperbarui",
+      "user": "USR-001",
+      "at": "2026-12-04T15:14:47.012Z"
+    },
+    {
+      "id": "cc454994-bf10-4b8e-b478-ab8b85928d64",
+      "action": "MEMBER_CREATE",
+      "detail": "Anggota PG-0010 ditambahkan",
+      "user": "USR-001",
+      "at": "2026-12-04T15:14:47.000Z"
+    },
+    {
+      "id": "9bf4a63d-448e-4f35-a95b-971dbe01409b",
+      "action": "LOGIN",
+      "detail": "Administrator masuk",
+      "user": "admin@powergym.local",
+      "at": "2026-12-04T15:14:46.983Z"
+    },
+    {
+      "id": "2932ace9-f28a-4876-b237-500b25a6af1e",
+      "action": "LOGIN",
+      "detail": "Administrator masuk",
+      "user": "admin@powergym.local",
+      "at": "2026-12-04T15:01:56.525Z"
+    },
+    {
+      "id": "c15bdc0a-4686-4089-9504-74037d4b9b2b",
+      "action": "MEMBER_DELETE",
+      "detail": "Anggota PG-0009 diarsipkan",
+      "user": "USR-001",
+      "at": "2026-12-04T14:53:44.747Z"
+    },
+    {
+      "id": "dddff0e1-8d3f-4886-9a79-8317fbb4a729",
+      "action": "LOGIN",
+      "detail": "Administrator masuk",
+      "user": "admin@powergym.local",
+      "at": "2026-12-04T14:53:44.168Z"
+    },
+    {
+      "id": "77f2ae5d-b283-42c9-8644-adebc50a7ad1",
+      "action": "LOGOUT",
+      "detail": "Administrator keluar",
+      "user": "system",
+      "at": "2026-12-04T14:53:42.943Z"
+    },
+    {
+      "id": "810ee107-4f66-415c-b14a-9711326a3442",
+      "action": "MEMBER_CREATE",
+      "detail": "Anggota PG-0009 ditambahkan",
+      "user": "USR-001",
+      "at": "2026-12-04T14:53:41.926Z"
+    },
+    {
+      "id": "436427de-566f-4370-b632-741abdcd1680",
+      "action": "LOGIN",
+      "detail": "Administrator masuk",
+      "user": "admin@powergym.local",
+      "at": "2026-12-04T14:53:29.489Z"
+    },
+    {
+      "id": "cef76763-2684-4ff2-91f1-a80d04b25d83",
+      "action": "LOGOUT",
+      "detail": "Administrator keluar",
+      "user": "system",
+      "at": "2026-12-04T14:53:00.950Z"
+    },
+    {
+      "id": "f4613671-2c8e-448c-a5b6-b29f342ff883",
+      "action": "MEMBER_DELETE",
+      "detail": "Anggota PG-0008 diarsipkan",
+      "user": "USR-001",
+      "at": "2026-12-04T14:53:00.907Z"
+    },
+    {
+      "id": "3b6f2de0-13fa-4f18-9296-e7e82d20ef7d",
+      "action": "MEMBER_DELETE",
+      "detail": "Anggota PG-0007 diarsipkan",
+      "user": "USR-001",
+      "at": "2026-12-04T14:53:00.895Z"
+    },
+    {
+      "id": "e7216290-796c-4713-bd84-cd5fcd1d5127",
+      "action": "MEMBER_CREATE",
+      "detail": "Anggota PG-0008 ditambahkan",
+      "user": "USR-001",
+      "at": "2026-12-04T14:53:00.879Z"
+    },
+    {
+      "id": "34d0a5d6-e6eb-4e12-b769-0f0008668ffe",
+      "action": "MEMBER_CREATE",
+      "detail": "Anggota PG-0007 ditambahkan",
+      "user": "USR-001",
+      "at": "2026-12-04T14:53:00.868Z"
+    },
+    {
+      "id": "92401fda-4906-4b4a-ad48-7b333088a822",
+      "action": "MEMBER_DELETE",
+      "detail": "Anggota PG-0006 diarsipkan",
+      "user": "USR-001",
+      "at": "2026-12-04T14:53:00.814Z"
+    },
+    {
+      "id": "0d6619be-fcff-42cc-b66d-837beb1f4b43",
+      "action": "MEMBER_UPDATE",
+      "detail": "Anggota PG-0006 diperbarui",
+      "user": "USR-001",
+      "at": "2026-12-04T14:53:00.807Z"
+    },
+    {
+      "id": "b4f09b0c-aebe-4e49-9880-250dcb696b3a",
+      "action": "MEMBER_CREATE",
+      "detail": "Anggota PG-0006 ditambahkan",
+      "user": "USR-001",
+      "at": "2026-12-04T14:53:00.793Z"
+    },
+    {
+      "id": "c4e1fe3c-a6a1-467b-95be-deaf678c0e0c",
+      "action": "LOGIN",
+      "detail": "Administrator masuk",
+      "user": "admin@powergym.local",
+      "at": "2026-12-04T14:53:00.772Z"
+    },
+    {
+      "id": "2595d74b-524f-456b-b42b-669f5c3e0915",
+      "action": "LOGIN",
+      "detail": "Administrator masuk",
+      "user": "admin@powergym.local",
+      "at": "2026-12-04T12:51:41.943Z"
+    },
+    {
+      "id": "fecfb050-cd54-4f69-9484-3df58d085556",
+      "action": "LOGOUT",
+      "detail": "Administrator keluar",
+      "user": "system",
+      "at": "2026-12-04T12:45:18.137Z"
+    },
+    {
+      "id": "3f92672a-4031-4938-aec9-e7f295ab9d77",
+      "action": "MEMBER_DELETE",
+      "detail": "Anggota PG-0005 diarsipkan",
+      "user": "USR-001",
+      "at": "2026-12-04T12:45:18.111Z"
+    },
+    {
+      "id": "42327b6d-8afc-4f7a-a2da-c4af74834b25",
+      "action": "MEMBER_UPDATE",
+      "detail": "Anggota PG-0005 diperbarui",
+      "user": "USR-001",
+      "at": "2026-12-04T12:45:18.108Z"
+    },
+    {
+      "id": "1307cd6c-ab03-4f29-a4e0-c953736aca2b",
+      "action": "MEMBER_CREATE",
+      "detail": "Anggota PG-0005 ditambahkan",
+      "user": "USR-001",
+      "at": "2026-12-04T12:45:18.098Z"
+    },
+    {
+      "id": "7529d518-cd4f-4f67-8f12-3db60e699da8",
+      "action": "LOGIN",
+      "detail": "Administrator masuk",
+      "user": "admin@powergym.local",
+      "at": "2026-12-04T12:45:18.089Z"
+    },
+    {
+      "id": "39340530-7859-446a-ad41-53a192c11e45",
+      "action": "LOGOUT",
+      "detail": "Administrator keluar",
+      "user": "system",
+      "at": "2026-12-04T12:45:00.912Z"
+    },
+    {
+      "id": "acae8dfb-03a3-40e3-9331-1a5c8effca3d",
+      "action": "MEMBER_DELETE",
+      "detail": "Anggota PG-0004 diarsipkan",
+      "user": "USR-001",
+      "at": "2026-12-04T12:45:00.866Z"
+    },
+    {
+      "id": "9909c79b-a067-4d6d-ba17-5fe385c8f553",
+      "action": "MEMBER_UPDATE",
+      "detail": "Anggota PG-0004 diperbarui",
+      "user": "USR-001",
+      "at": "2026-12-04T12:45:00.859Z"
+    },
+    {
+      "id": "aa5ba9f9-274f-44d1-941e-da518b7cd363",
+      "action": "MEMBER_CREATE",
+      "detail": "Anggota PG-0004 ditambahkan",
+      "user": "USR-001",
+      "at": "2026-12-04T12:45:00.846Z"
+    },
+    {
+      "id": "5b253289-6488-4d71-aaa5-87dad8bd6a3e",
+      "action": "LOGIN",
+      "detail": "Administrator masuk",
+      "user": "admin@powergym.local",
+      "at": "2026-12-04T12:45:00.827Z"
+    },
     {
       "id": "00f635c1-f059-4328-b046-667aaab45ee4",
       "action": "LOGIN",
@@ -81,5 +1455,138 @@
       "at": "2026-11-22T15:00:47.782Z"
     }
   ],
-  "chat": []
+  "chat": [
+    {
+      "id": "da98bd1d-333d-4134-907c-10866e1cd4aa",
+      "question": "Berapa harga membership?",
+      "answer": "Harga membership belum dicantumkan karena perlu konfirmasi langsung dari pengelola Power Gym. Silakan tanyakan kepada pihak gym untuk informasi harga terbaru.",
+      "at": "2026-12-04T12:45:00.897Z"
+    },
+    {
+      "id": "6f16dd97-95a2-4357-af81-007450567a47",
+      "question": "Apa warna favorit admin?",
+      "answer": "Maaf, saya belum memiliki informasi terverifikasi untuk pertanyaan tersebut. Silakan hubungi pengelola Power Gym agar mendapatkan jawaban yang tepat.",
+      "at": "2026-12-04T12:45:00.901Z"
+    },
+    {
+      "id": "fbe89d3c-b8f0-411b-ac5d-cfffe8090350",
+      "question": "Berapa harga membership?",
+      "answer": "Harga membership belum dicantumkan karena perlu konfirmasi langsung dari pengelola Power Gym. Silakan tanyakan kepada pihak gym untuk informasi harga terbaru.",
+      "at": "2026-12-04T12:45:18.126Z"
+    },
+    {
+      "id": "6757ca8e-8af4-43cc-b046-7f0d512c04a4",
+      "question": "Apa warna favorit admin?",
+      "answer": "Maaf, saya belum memiliki informasi terverifikasi untuk pertanyaan tersebut. Silakan hubungi pengelola Power Gym agar mendapatkan jawaban yang tepat.",
+      "at": "2026-12-04T12:45:18.130Z"
+    },
+    {
+      "id": "7e864d3f-4100-4aef-9683-a3956725b122",
+      "question": "Berapa harga membership?",
+      "answer": "Harga membership belum dicantumkan karena perlu konfirmasi langsung dari pengelola Power Gym. Silakan tanyakan kepada pihak gym untuk informasi harga terbaru.",
+      "at": "2026-12-04T14:53:00.921Z"
+    },
+    {
+      "id": "0b1d7d03-9619-4436-8f3e-10531b06517f",
+      "question": "Apa warna favorit admin?",
+      "answer": "Maaf, saya belum memiliki informasi terverifikasi untuk pertanyaan tersebut. Silakan hubungi pengelola Power Gym agar mendapatkan jawaban yang tepat.",
+      "at": "2026-12-04T14:53:00.931Z"
+    },
+    {
+      "id": "9daf4035-19ed-46e9-a3bb-5be900fe525a",
+      "question": "Berapa harga membership?",
+      "answer": "Harga membership belum dicantumkan karena perlu konfirmasi langsung dari pengelola Power Gym. Silakan tanyakan kepada pihak gym untuk informasi harga terbaru.",
+      "at": "2026-12-04T15:14:47.087Z"
+    },
+    {
+      "id": "275277ba-b4b1-4d14-a3cb-ffa0e0dcbad6",
+      "question": "Apa warna favorit admin?",
+      "answer": "Maaf, saya belum memiliki informasi terverifikasi untuk pertanyaan tersebut. Silakan hubungi pengelola Power Gym agar mendapatkan jawaban yang tepat.",
+      "at": "2026-12-04T15:14:47.092Z"
+    },
+    {
+      "id": "5075fe02-fd09-4a5e-8176-3c546eab6c77",
+      "question": "Berapa harga membership?",
+      "answer": "Harga membership belum dicantumkan karena perlu konfirmasi langsung dari pengelola Power Gym. Silakan tanyakan kepada pihak gym untuk informasi harga terbaru.",
+      "at": "2026-12-04T15:18:28.419Z"
+    },
+    {
+      "id": "8fb76482-903d-4202-9dfd-ce9a10056fc3",
+      "question": "Apa warna favorit admin?",
+      "answer": "Maaf, saya belum memiliki informasi terverifikasi untuk pertanyaan tersebut. Silakan hubungi pengelola Power Gym agar mendapatkan jawaban yang tepat.",
+      "at": "2026-12-04T15:18:28.425Z"
+    },
+    {
+      "id": "dc0f6b79-58c8-4dff-93bb-e6629d7ad9f5",
+      "question": "Berapa harga membership?",
+      "answer": "Harga membership belum dicantumkan karena perlu konfirmasi langsung dari pengelola Power Gym. Silakan tanyakan kepada pihak gym untuk informasi harga terbaru.",
+      "at": "2026-12-04T15:33:23.431Z"
+    },
+    {
+      "id": "0b4e5c0d-1430-452b-bf1d-249b1cb8feff",
+      "question": "Apa warna favorit admin?",
+      "answer": "Maaf, saya belum memiliki informasi terverifikasi untuk pertanyaan tersebut. Silakan hubungi pengelola Power Gym agar mendapatkan jawaban yang tepat.",
+      "at": "2026-12-04T15:33:23.435Z"
+    },
+    {
+      "id": "ee8773bb-5b41-4860-bf45-3060f847b375",
+      "question": "Berapa harga membership?",
+      "answer": "Harga membership belum dicantumkan karena perlu konfirmasi langsung dari pengelola Power Gym. Silakan tanyakan kepada pihak gym untuk informasi harga terbaru.",
+      "at": "2026-12-04T15:33:39.292Z"
+    },
+    {
+      "id": "eaa3d16e-b8f0-46d7-94f0-862ddc5109b0",
+      "question": "Apa warna favorit admin?",
+      "answer": "Maaf, saya belum memiliki informasi terverifikasi untuk pertanyaan tersebut. Silakan hubungi pengelola Power Gym agar mendapatkan jawaban yang tepat.",
+      "at": "2026-12-04T15:33:39.296Z"
+    },
+    {
+      "id": "cc988f53-2c40-44fb-b366-f1806643a755",
+      "question": "Berapa harga membership?",
+      "answer": "Harga membership belum dicantumkan karena perlu konfirmasi langsung dari pengelola Power Gym. Silakan tanyakan kepada pihak gym untuk informasi harga terbaru.",
+      "at": "2026-12-04T15:34:49.459Z"
+    },
+    {
+      "id": "58d61ce0-c89b-47cb-abc7-887b07647b0c",
+      "question": "Apa warna favorit admin?",
+      "answer": "Maaf, saya belum memiliki informasi terverifikasi untuk pertanyaan tersebut. Silakan hubungi pengelola Power Gym agar mendapatkan jawaban yang tepat.",
+      "at": "2026-12-04T15:34:49.463Z"
+    },
+    {
+      "id": "1093f37b-084e-45f0-bbf0-98b6b8a2ace5",
+      "question": "Berapa harga membership?",
+      "answer": "Harga membership belum dicantumkan karena perlu konfirmasi langsung dari pengelola Power Gym. Silakan tanyakan kepada pihak gym untuk informasi harga terbaru.",
+      "at": "2026-12-04T15:48:17.910Z"
+    },
+    {
+      "id": "0b8c30ed-43c2-45e4-85a4-452645886cf9",
+      "question": "Apa warna favorit admin?",
+      "answer": "Maaf, saya belum memiliki informasi terverifikasi untuk pertanyaan tersebut. Silakan hubungi pengelola Power Gym agar mendapatkan jawaban yang tepat.",
+      "at": "2026-12-04T15:48:17.915Z"
+    },
+    {
+      "id": "cc771d20-8f3f-489a-be66-f150a8945abd",
+      "question": "Berapa harga membership?",
+      "answer": "Harga membership belum dicantumkan karena perlu konfirmasi langsung dari pengelola Power Gym. Silakan tanyakan kepada pihak gym untuk informasi harga terbaru.",
+      "at": "2026-12-04T15:48:35.039Z"
+    },
+    {
+      "id": "fdc5be98-b086-4d59-ae76-15b8939ead13",
+      "question": "Apa warna favorit admin?",
+      "answer": "Maaf, saya belum memiliki informasi terverifikasi untuk pertanyaan tersebut. Silakan hubungi pengelola Power Gym agar mendapatkan jawaban yang tepat.",
+      "at": "2026-12-04T15:48:35.045Z"
+    },
+    {
+      "id": "bda55e14-7eaf-4db5-b16d-46a110adc945",
+      "question": "Berapa harga membership?",
+      "answer": "Harga membership belum dicantumkan karena perlu konfirmasi langsung dari pengelola Power Gym. Silakan tanyakan kepada pihak gym untuk informasi harga terbaru.",
+      "at": "2026-12-04T15:52:46.819Z"
+    },
+    {
+      "id": "1e72ac6f-8dc4-4c2d-9247-575f94a6766e",
+      "question": "Apa warna favorit admin?",
+      "answer": "Maaf, saya belum memiliki informasi terverifikasi untuk pertanyaan tersebut. Silakan hubungi pengelola Power Gym agar mendapatkan jawaban yang tepat.",
+      "at": "2026-12-04T15:52:46.826Z"
+    }
+  ]
 }

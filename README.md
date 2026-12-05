@@ -14,25 +14,28 @@ Capstone Asah 2026 — Team A26-CS202 (Next Level)
 
 ## Run locally
 
-Requirements: Node.js 20+ (no npm packages required).
+Requirements: Node.js 20+.
 
 ```bash
-cp .env.example .env
-# Set ADMIN_EMAIL and ADMIN_PASSWORD in your shell or configure your process manager.
-ADMIN_EMAIL=admin@powergym.local ADMIN_PASSWORD='ChangeMe!2026' npm start
+npm install
+npm run start
 ```
 
 Open `http://127.0.0.1:4177`.
+
+The backend uses Express. API clients should use versioned routes under `/api/v1` (for example, `/api/v1/members`). Existing unversioned `/api/*` routes are retained as compatibility aliases.
 
 Demo login (development only):
 - Email: `admin@powergym.local`
 - Password: `ChangeMe!2026`
 
-Change the demo password before sharing or deploying. The server reads environment variables; it does not automatically parse `.env` without a process manager/dotenv loader. Do not reuse the demo credential in production.
+Change the demo password before sharing or deploying. The server reads `ADMIN_EMAIL` and `ADMIN_PASSWORD` from the process environment or the project `.env` file. Do not reuse the demo credential in production.
 
-## Data persistence and SQL
+## Temporary demo data and SQL
 
-The executable workspace build uses a local JSON persistence adapter at `storage/db.json`, because this execution environment does not provide a MySQL server, PHP MySQL driver, or SQLite driver. The import-ready MySQL schema and synthetic demo rows are provided in `database/power_gym_fitness.sql` for phpMyAdmin. **The local JSON adapter is not connected to the MySQL dump.** Before production, implement/configure a MySQL repository adapter and run the production integration tests; do not describe the present runtime as MySQL-backed.
+The local demo runtime loads a fresh copy of [`fixtures/demo-seed.json`](fixtures/demo-seed.json) into memory every time it starts. It includes the three original demonstration members and PG-0007–PG-0009 for H-7/H-3 reminder checks; dates are relative to the current day. Member/package edits, activity logs, chat history, and uploaded payment proof images are temporary and disappear when the server stops. They are never written to `storage/db.json` or `storage/payment-proofs/`; any existing files there are left untouched and are not loaded.
+
+The import-ready MySQL schema and synthetic demo rows are provided in `database/power_gym_fitness.sql` for phpMyAdmin. **The local demo runtime is not connected to the MySQL dump.** Before production or a real data migration, implement/configure a persistent MySQL repository and file/object storage, then run production integration tests.
 
 ## Testing
 

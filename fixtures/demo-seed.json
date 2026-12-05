@@ -1,0 +1,88 @@
+{
+  "packages": [
+    {
+      "id": "PKG-001",
+      "name": "Monthly",
+      "durationDays": 30,
+      "price": 0,
+      "description": "Harga dan ketentuan dikonfirmasi langsung kepada pengelola.",
+      "active": true
+    },
+    {
+      "id": "PKG-002",
+      "name": "Quarterly",
+      "durationDays": 90,
+      "price": 0,
+      "description": "Harga dan ketentuan dikonfirmasi langsung kepada pengelola.",
+      "active": true
+    }
+  ],
+  "members": [
+    {
+      "id": "PG-0001",
+      "name": "Demo Member One",
+      "phone": "081234567801",
+      "email": "",
+      "packageId": "PKG-001",
+      "startOffsetDays": -12,
+      "endOffsetDays": 18,
+      "status": "active",
+      "notes": "Synthetic demonstration record"
+    },
+    {
+      "id": "PG-0002",
+      "name": "Demo Member Two",
+      "phone": "081234567802",
+      "email": "",
+      "packageId": "PKG-002",
+      "startOffsetDays": -100,
+      "endOffsetDays": -10,
+      "status": "active",
+      "notes": "Synthetic demonstration record"
+    },
+    {
+      "id": "PG-0003",
+      "name": "Demo Member Three",
+      "phone": "081234567803",
+      "email": "",
+      "packageId": "PKG-001",
+      "startOffsetDays": -2,
+      "endOffsetDays": 4,
+      "status": "active",
+      "notes": "Synthetic demonstration record"
+    },
+    {
+      "id": "PG-0007",
+      "name": "Reminder Sample H-7",
+      "phone": "081234567807",
+      "email": "",
+      "packageId": "PKG-001",
+      "startOffsetDays": -30,
+      "endOffsetDays": 7,
+      "status": "active",
+      "notes": "Synthetic H-7 reminder test record"
+    },
+    {
+      "id": "PG-0008",
+      "name": "Reminder Sample H-3",
+      "phone": "081234567808",
+      "email": "",
+      "packageId": "PKG-001",
+      "startOffsetDays": -30,
+      "endOffsetDays": 3,
+      "status": "active",
+      "notes": "Synthetic H-3 reminder test record"
+    },
+    {
+      "id": "PG-0009",
+      "name": "Reminder Sample H-3 Tomorrow",
+      "phone": "081234567809",
+      "email": "",
+      "packageId": "PKG-001",
+      "startOffsetDays": -30,
+      "endOffsetDays": 1,
+      "status": "active",
+      "notes": "Synthetic H-3 reminder test record"
+    }
+  ]
+}

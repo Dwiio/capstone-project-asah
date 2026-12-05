@@ -41,6 +41,10 @@ CREATE TABLE members (
  package_id BIGINT UNSIGNED NOT NULL,
  start_date DATE NOT NULL,
  end_date DATE NOT NULL,
+ payment_proof_path VARCHAR(500) NULL,
+ payment_proof_original_name VARCHAR(255) NULL,
+ payment_proof_mime_type ENUM('image/png','image/jpeg') NULL,
+ payment_proof_size_bytes INT UNSIGNED NULL,
  administrative_status ENUM('active','inactive') NOT NULL DEFAULT 'active',
  notes VARCHAR(500) NULL,
  created_at TIMESTAMP NOT NULL DEFAULT CURRENT_TIMESTAMP,
@@ -48,6 +52,7 @@ CREATE TABLE members (
  deleted_at TIMESTAMP NULL,
  CONSTRAINT fk_members_package FOREIGN KEY(package_id) REFERENCES membership_packages(id) ON UPDATE CASCADE ON DELETE RESTRICT,
  CONSTRAINT chk_members_dates CHECK(end_date >= start_date),
+ CONSTRAINT chk_payment_proof_size CHECK(payment_proof_size_bytes IS NULL OR payment_proof_size_bytes <= 5242880),
  INDEX idx_member_name(full_name), INDEX idx_member_phone(phone), INDEX idx_member_dates(end_date), INDEX idx_member_status(administrative_status), INDEX idx_member_package(package_id), INDEX idx_member_deleted(deleted_at)
 ) ENGINE=InnoDB;
 CREATE TABLE membership_histories (
@@ -83,4 +88,6 @@ INSERT INTO members(member_code,full_name,phone,package_id,start_date,end_date,a
 ('PG-0002','Demo Member Two','081234567802',2,DATE_SUB(CURDATE(),INTERVAL 100 DAY),DATE_SUB(CURDATE(),INTERVAL 10 DAY),'active','SYNTHETIC DEMO RECORD'),
 ('PG-0003','Demo Member Three','081234567803',1,DATE_SUB(CURDATE(),INTERVAL 2 DAY),DATE_ADD(CURDATE(),INTERVAL 4 DAY),'active','SYNTHETIC DEMO RECORD');
 -- Computed membership status: expired when end_date < CURDATE(); otherwise use administrative_status.
+-- Expiry reminders are calculated, not stored: H-7 = 4-7 days and H-3 = 0-3 days (DATEDIFF(end_date,CURDATE())).
+-- Include only active, non-deleted members with an end_date from CURDATE() through CURDATE() + 7 days.
 -- Do not use the zero demo prices as real commercial prices.

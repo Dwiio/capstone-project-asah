@@ -4,9 +4,11 @@
 
 No hosting provider, domain, DNS control, or deployment credentials were provided. A public internet URL and HTTPS certificate cannot be created from this workspace alone. This package is prepared for deployment but is **not published**.
 
+For local testing, run `npm run start` and open `http://127.0.0.1:4177`. The local demo data and uploaded payment proofs are in memory and reset on every start; this mode is not suitable for keeping real records. Production deployments should terminate HTTPS at a reverse proxy and set `NODE_ENV=production`.
+
 ## Recommended production path
 
-Use a Node.js 20+ VPS or managed Node hosting for the current application. The current workspace runtime uses a JSON file adapter; do not use it for multi-user commercial production without a database migration and concurrency/backup strategy.
+Use a Node.js 20+ VPS or managed Node hosting for the current application. The current workspace runtime uses a volatile in-memory demo store; do not use it for multi-user commercial production without a persistent database and file-storage migration.
 
 For a MySQL production deployment:
 1. Create a MySQL 8+ database with `utf8mb4_unicode_ci`.

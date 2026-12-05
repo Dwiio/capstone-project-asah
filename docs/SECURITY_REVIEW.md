@@ -9,10 +9,10 @@ Implemented in current Node runtime:
 - Auth required for all membership/package/analytics/activity routes.
 - Server-side input validation, JSON payload size cap, path traversal guard, and response security headers.
 - Chatbot has no access to member/admin endpoints or records.
-- Runtime JSON storage file is created with restrictive mode 0600.
+- Local test records and payment proof bytes are held in memory and reset on startup; existing local storage files are not accessed.
 
 Production hardening still required:
-- Replace JSON store with MySQL repository and use least-privilege DB user.
+- Implement persistent MySQL and file/object storage with a least-privilege database user and backups.
 - Use a high-entropy session secret, secure cookies behind HTTPS, reverse-proxy rate limits, centralized session store, and log rotation.
 - Add password reset/change flow, MFA if required, admin account lifecycle, audit retention policy, backups, restore drills, CSP nonce/hash policy, and external security review.
 - Add stricter origin validation and persistent login throttling for horizontally scaled production.
