@@ -7,7 +7,6 @@
 </p>
 
 <p align="center">
-  <strong>.</strong><br>
   Aplikasi web untuk membantu pengelolaan membership Power Gym & Fitness.
 </p>
 
