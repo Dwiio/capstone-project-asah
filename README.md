@@ -3,8 +3,6 @@
 Website publik dan Admin Panel untuk pencatatan membership Power Gym & Fitness.
 
 ## Fitur
-- Landing page responsif dengan logo dan 12 foto asli gym.
-- Interactive 3D Coverflow Carousel 12 foto: depth/scale/tilt, klik kartu samping, swipe/drag, keyboard, autoplay pause-on-hover, progress indicator, dan lightbox.
 - Paket harga resmi: Daily Pass 15K, Daily Pass Include Treadmill 25K, Monthly Pass 150K.
 - Chatbot FAQ rule-based melalui `POST /api/chat`, memakai ilustrasi maskot robot Power Gym yang disediakan.
 - Login admin dengan session cookie HttpOnly, CSRF token, dan pembatasan percobaan login.
@@ -12,7 +10,7 @@ Website publik dan Admin Panel untuk pencatatan membership Power Gym & Fitness.
 - CRUD member, pencarian nama/ID, filter status/paket, detail, edit, renewal +1/+30 hari, dan delete confirmation. Nomor WhatsApp anggota tidak dikumpulkan; hanya nomor WhatsApp Admin yang disimpan sebagai kontak gym.
 - Analytics summary dihitung dari data JSON, mendukung tampilan harian, mingguan (12 minggu), 3/6/12 bulan, dan rentang tanggal khusus.
 - JSON storage lokal dan skema SQL MySQL.
-- Automated tests menggunakan Node.js built-in test runner.
+
 
 ## Persyaratan
 - Node.js 20 atau lebih baru.
