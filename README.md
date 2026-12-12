@@ -22,8 +22,6 @@ Aplikasi ini mendigitalisasi alur administrasi membership melalui panel admin. A
 
 Aplikasi yang dikembangkan juga dilengkapi website publik untuk memperkenalkan gym serta dua fitur pelengkap—dashboard analitik membership dan chatbot informasi gym—agar informasi gym lebih mudah diakses dan proses administrasi menjadi lebih informatif.
 
-> **Jenis proyek:** Purwarupa / Minimum Viable Product (MVP) untuk capstone.  
-> Proyek ini ditujukan untuk demonstrasi dan validasi alur utama, bukan diklaim sebagai platform manajemen gym komersial atau berskala enterprise.
 
 ## Informasi Proyek
 
