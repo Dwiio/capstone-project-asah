@@ -39,6 +39,14 @@ Aplikasi yang dikembangkan juga dilengkapi website publik untuk memperkenalkan g
 | Nama Aplikasi | Power Gym & Fitness |
 | Kategori Proyek | Aplikasi Web · MVP Manajemen Membership |
 
+## Demo Aplikasi
+
+Test Live Power Gym & Fitness dapat diakses secara online melalui tautan berikut:
+
+- **Test Live:** [https://powergymfitness.up.railway.app](https://powergymfitness.up.railway.app)
+
+---
+
 ## Tujuan Proyek
 
 1. Menggantikan pencatatan membership secara manual dengan pencatatan digital yang lebih terstruktur.
