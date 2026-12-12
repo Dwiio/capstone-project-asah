@@ -42,7 +42,9 @@ Aplikasi yang dikembangkan juga dilengkapi website publik untuk memperkenalkan g
 Test Live Power Gym & Fitness dapat diakses secara online melalui tautan berikut:
 
 - **Test Live:** [https://powergymfitness.up.railway.app](https://powergymfitness.up.railway.app)
-
+- **Username: Admin**
+- **Password: powergym2026**
+- **CATATAN : JIKA UJI COBA GANTI PASSWORD HARUS DIKEMBALIKAN LAGI KE "powergym2026"**
 ---
 
 ## Tujuan Proyek
