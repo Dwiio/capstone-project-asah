@@ -1,0 +1,282 @@
+[
+  {
+    "id": "eq-01",
+    "name": "Seated Calf Raise Machine",
+    "category": "Legs",
+    "description": "Melatih otot betis melalui gerakan fleksi dan ekstensi pergelangan kaki dengan beban terkontrol.",
+    "image": "/assets/images/equipment/eq-01-seated-calf-raise.jpeg"
+  },
+  {
+    "id": "eq-02",
+    "name": "Body Weight Scale",
+    "category": "Full Body & Free Weights",
+    "description": "Digunakan untuk memantau berat badan sebagai salah satu indikator perkembangan program latihan.",
+    "image": "/assets/images/equipment/eq-02-body-weight-scale.jpeg"
+  },
+  {
+    "id": "eq-03",
+    "name": "Upright Stationary Bike",
+    "category": "Cardio",
+    "description": "Sepeda statis untuk latihan kardio berdampak rendah yang membantu meningkatkan daya tahan jantung dan paru-paru.",
+    "image": "/assets/images/equipment/eq-03-upright-stationary-bike.jpeg"
+  },
+  {
+    "id": "eq-04",
+    "name": "Treadmill",
+    "category": "Cardio",
+    "description": "Digunakan untuk berjalan atau berlari di tempat guna melatih kebugaran kardiovaskular dan stamina.",
+    "image": "/assets/images/equipment/eq-04-treadmill.jpeg"
+  },
+  {
+    "id": "eq-05",
+    "name": "Leg Press Machine",
+    "category": "Legs",
+    "description": "Melatih paha depan, paha belakang, dan glutes melalui gerakan mendorong platform dengan kaki.",
+    "image": "/assets/images/equipment/eq-05-leg-press.jpeg"
+  },
+  {
+    "id": "eq-06",
+    "name": "Pec Deck Chest Fly Machine",
+    "category": "Chest",
+    "description": "Gerakan membuka dan merapatkan lengan pada mesin ini berfokus pada otot dada (pectoralis).",
+    "image": "/assets/images/equipment/eq-06-pec-deck-chest-fly.jpeg"
+  },
+  {
+    "id": "eq-07",
+    "name": "Seated Chest Press Machine",
+    "category": "Chest",
+    "description": "Melatih otot dada, dengan bantuan bahu depan dan trisep saat mendorong pegangan ke depan.",
+    "image": "/assets/images/equipment/eq-07-seated-chest-press.jpeg"
+  },
+  {
+    "id": "eq-08",
+    "name": "Seated Row Machine",
+    "category": "Back",
+    "description": "Gerakan menarik pegangan ke arah tubuh melatih otot punggung tengah dan membantu memperkuat postur.",
+    "image": "/assets/images/equipment/eq-08-seated-row.jpeg"
+  },
+  {
+    "id": "eq-09",
+    "name": "45-Degree Leg Press",
+    "category": "Legs",
+    "description": "Mesin leg press bersudut untuk melatih quadriceps, hamstring, dan glutes secara terarah.",
+    "image": "/assets/images/equipment/eq-09-45-degree-leg-press.jpeg"
+  },
+  {
+    "id": "eq-10",
+    "name": "Leg Extension Machine",
+    "category": "Legs",
+    "description": "Melatih quadriceps melalui gerakan meluruskan lutut dengan tahanan beban.",
+    "image": "/assets/images/equipment/eq-10-leg-extension.jpeg"
+  },
+  {
+    "id": "eq-11",
+    "name": "Functional Trainer Cable Station",
+    "category": "Full Body & Free Weights",
+    "description": "Sistem katrol serbaguna untuk variasi latihan dada, punggung, bahu, lengan, dan core.",
+    "image": "/assets/images/equipment/eq-11-functional-trainer-cable-station.jpeg"
+  },
+  {
+    "id": "eq-12",
+    "name": "Dumbbell Rack",
+    "category": "Full Body & Free Weights",
+    "description": "Penyimpanan dumbbell untuk latihan beban bebas seperti press, row, curl, dan berbagai gerakan unilateral.",
+    "image": "/assets/images/equipment/eq-12-dumbbell-rack.jpeg"
+  },
+  {
+    "id": "eq-13",
+    "name": "Selectorized Strength Machine",
+    "category": "Shoulders & Arms",
+    "description": "Mesin latihan beban dengan posisi duduk dan sandaran untuk gerakan kekuatan tubuh bagian atas; sesuaikan gerakan dengan instruksi pada alat.",
+    "image": "/assets/images/equipment/eq-13-selectorized-strength-machine.jpeg"
+  },
+  {
+    "id": "eq-14",
+    "name": "Adjustable Weight Bench",
+    "category": "Full Body & Free Weights",
+    "description": "Bangku latihan yang mendukung berbagai posisi untuk dumbbell press, row, dan latihan beban bebas lainnya.",
+    "image": "/assets/images/equipment/eq-14-adjustable-weight-bench.jpeg"
+  },
+  {
+    "id": "eq-15",
+    "name": "Upright Exercise Bike",
+    "category": "Cardio",
+    "description": "Sepeda statis posisi tegak untuk latihan aerobik dan meningkatkan daya tahan kardiovaskular.",
+    "image": "/assets/images/equipment/eq-15-upright-exercise-bike.jpeg"
+  },
+  {
+    "id": "eq-16",
+    "name": "Flat Weight Bench",
+    "category": "Full Body & Free Weights",
+    "description": "Bangku datar untuk menopang latihan dumbbell atau barbell seperti bench press dan variasi latihan lainnya.",
+    "image": "/assets/images/equipment/eq-16-flat-weight-bench.jpeg"
+  },
+  {
+    "id": "eq-17",
+    "name": "Olympic Bench Press Station",
+    "category": "Chest",
+    "description": "Stasiun bench press untuk melatih otot dada, trisep, dan bahu depan menggunakan barbell.",
+    "image": "/assets/images/equipment/eq-17-olympic-bench-press.jpeg"
+  },
+  {
+    "id": "eq-18",
+    "name": "Treadmill",
+    "category": "Cardio",
+    "description": "Alat berjalan dan berlari di tempat untuk melatih stamina serta kebugaran jantung dan paru-paru.",
+    "image": "/assets/images/equipment/eq-18-treadmill-2.jpeg"
+  },
+  {
+    "id": "eq-19",
+    "name": "Power Rack",
+    "category": "Full Body & Free Weights",
+    "description": "Rangka latihan untuk menopang gerakan barbell seperti squat dan bench press dengan pengaturan pengaman.",
+    "image": "/assets/images/equipment/eq-19-power-rack.jpeg"
+  },
+  {
+    "id": "eq-20",
+    "name": "Seated Shoulder Press Machine",
+    "category": "Shoulders & Arms",
+    "description": "Gerakan mendorong beban ke atas untuk melatih deltoid (bahu) dan trisep.",
+    "image": "/assets/images/equipment/eq-20-seated-shoulder-press.jpeg"
+  },
+  {
+    "id": "eq-21",
+    "name": "Preacher Curl Bench",
+    "category": "Shoulders & Arms",
+    "description": "Sandaran lengan membantu mengisolasi gerakan biceps curl agar fokus latihan berada pada otot bisep.",
+    "image": "/assets/images/equipment/eq-21-preacher-curl-bench.jpeg"
+  },
+  {
+    "id": "eq-22",
+    "name": "Incline Bench Press Station",
+    "category": "Chest",
+    "description": "Bangku dan dudukan miring mendukung latihan dorong untuk menargetkan dada bagian atas serta trisep.",
+    "image": "/assets/images/equipment/eq-22-incline-bench-press.jpeg"
+  },
+  {
+    "id": "eq-23",
+    "name": "Lat Pulldown Machine",
+    "category": "Back",
+    "description": "Gerakan menarik bar dari atas ke arah dada terutama melatih latissimus dorsi dan otot punggung atas.",
+    "image": "/assets/images/equipment/eq-23-lat-pulldown.jpeg"
+  },
+  {
+    "id": "eq-24",
+    "name": "Punching Bag",
+    "category": "Full Body & Free Weights",
+    "description": "Sarana latihan tinju untuk koordinasi, kekuatan pukulan, dan conditioning seluruh tubuh.",
+    "image": "/assets/images/equipment/eq-24-punching-bag.jpeg"
+  },
+  {
+    "id": "eq-25",
+    "name": "Incline Chest Press Machine",
+    "category": "Chest",
+    "description": "Mesin chest press dengan sudut miring yang menekankan otot dada bagian atas, dibantu bahu depan dan trisep.",
+    "image": "/assets/images/equipment/eq-25-incline-chest-press.jpeg"
+  },
+  {
+    "id": "eq-26",
+    "name": "Elliptical Cross Trainer",
+    "category": "Cardio",
+    "description": "Latihan kardio dengan gerakan elips yang melibatkan tubuh bagian bawah dan lengan dengan benturan relatif rendah.",
+    "image": "/assets/images/equipment/eq-26-elliptical-cross-trainer.jpeg"
+  },
+  {
+    "id": "eq-27",
+    "name": "Smith Machine with Bench",
+    "category": "Full Body & Free Weights",
+    "description": "Barbell terpandu pada rel vertikal untuk latihan seperti bench press dan squat dengan lintasan gerak terarah.",
+    "image": "/assets/images/equipment/eq-27-smith-machine-with-bench.jpeg"
+  },
+  {
+    "id": "eq-28",
+    "name": "Roman Chair / Back Extension Bench",
+    "category": "Back",
+    "description": "Digunakan untuk gerakan back extension yang melatih erector spinae dan otot penopang punggung bawah.",
+    "image": "/assets/images/equipment/eq-28-roman-chair-back-extension.jpeg"
+  },
+  {
+    "id": "eq-29",
+    "name": "Cable Functional Trainer",
+    "category": "Full Body & Free Weights",
+    "description": "Mesin kabel dengan titik tarikan yang dapat disesuaikan untuk latihan berbagai kelompok otot.",
+    "image": "/assets/images/equipment/eq-29-cable-functional-trainer.jpeg"
+  },
+  {
+    "id": "eq-30",
+    "name": "Adjustable Training Bench",
+    "category": "Full Body & Free Weights",
+    "description": "Bangku latihan untuk menopang gerakan beban bebas dalam posisi datar atau sudut tertentu.",
+    "image": "/assets/images/equipment/eq-30-adjustable-training-bench.jpeg"
+  },
+  {
+    "id": "eq-31",
+    "name": "Dumbbell Rack",
+    "category": "Full Body & Free Weights",
+    "description": "Rak penyimpanan dumbbell yang memudahkan pemilihan beban untuk latihan kekuatan seluruh tubuh.",
+    "image": "/assets/images/equipment/eq-31-dumbbell-rack-2.jpeg"
+  },
+  {
+    "id": "eq-32",
+    "name": "Smith Machine",
+    "category": "Full Body & Free Weights",
+    "description": "Mesin barbell berpemandu untuk variasi squat, press, dan latihan kekuatan dengan lintasan lebih stabil.",
+    "image": "/assets/images/equipment/eq-32-smith-machine.jpeg"
+  },
+  {
+    "id": "eq-33",
+    "name": "Leg Curl Machine",
+    "category": "Legs",
+    "description": "Gerakan menekuk lutut melawan beban untuk melatih hamstring pada bagian belakang paha.",
+    "image": "/assets/images/equipment/eq-33-leg-curl.jpeg"
+  },
+  {
+    "id": "eq-34",
+    "name": "Multi-Station Cable Machine",
+    "category": "Full Body & Free Weights",
+    "description": "Stasiun kabel multi-fungsi untuk latihan tarik dan dorong pada dada, punggung, bahu, lengan, serta core.",
+    "image": "/assets/images/equipment/eq-34-multi-station-cable-machine.jpeg"
+  },
+  {
+    "id": "eq-35",
+    "name": "Seated Row / Pulley Machine",
+    "category": "Back",
+    "description": "Latihan tarikan horizontal untuk menguatkan punggung tengah, latissimus dorsi, dan bisep.",
+    "image": "/assets/images/equipment/eq-35-seated-row-pulley.jpeg"
+  },
+  {
+    "id": "eq-36",
+    "name": "Chest Fly Machine",
+    "category": "Chest",
+    "description": "Mesin gerakan fly untuk melatih otot dada melalui gerakan merapatkan kedua lengan.",
+    "image": "/assets/images/equipment/eq-36-chest-fly-machine.jpeg"
+  },
+  {
+    "id": "eq-37",
+    "name": "Treadmill",
+    "category": "Cardio",
+    "description": "Treadmill untuk latihan jalan cepat atau lari dengan intensitas yang dapat disesuaikan.",
+    "image": "/assets/images/equipment/eq-37-treadmill-3.jpeg"
+  },
+  {
+    "id": "eq-38",
+    "name": "Seated Leg Curl Machine",
+    "category": "Legs",
+    "description": "Melatih hamstring melalui gerakan menekuk lutut dengan posisi duduk dan beban terkontrol.",
+    "image": "/assets/images/equipment/eq-38-seated-leg-curl.jpeg"
+  },
+  {
+    "id": "eq-39",
+    "name": "Decline / Abdominal Bench",
+    "category": "Core & Abs",
+    "description": "Bangku miring untuk variasi sit-up dan latihan perut yang menargetkan otot abdominal.",
+    "image": "/assets/images/equipment/eq-39-decline-abdominal-bench.jpeg"
+  },
+  {
+    "id": "eq-40",
+    "name": "Stationary Exercise Bike",
+    "category": "Cardio",
+    "description": "Sepeda statis untuk latihan aerobik, pemanasan, dan peningkatan daya tahan tubuh.",
+    "image": "/assets/images/equipment/eq-40-stationary-exercise-bike.jpeg"
+  }
+]
